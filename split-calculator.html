@@ -45,6 +45,7 @@ a{color:#0a6ea8}a:hover{color:#064c75}
 .hero .wrap{position:relative;z-index:1}
 .hero h1{color:#fff;max-width:16ch}
 .hero-sub{margin:.75rem 0 0;max-width:52ch;color:#bcd6e9;font-size:1rem}
+.byline{margin:.55rem 0 0;font-size:.82rem;color:#8fb6d3}
 
 /* calculator — compact */
 .calc{margin-top:1.5rem;max-width:860px;background:#fff;color:#15212e;border-radius:14px;padding:clamp(.85rem,2.1vw,1.2rem);box-shadow:0 1px 2px rgba(9,30,50,.1),0 14px 34px -12px rgba(5,22,38,.42)}
@@ -185,7 +186,9 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <section class="hero"><div class="wrap">
   <h1>Swim Split Calculator</h1>
   <p class="hero-sub">Give it a target time. It gives you the splits that get you there.</p>
+  <p class="byline">By TimeSwimConvertor · Last updated 29 November 2026</p>
   <div class="calc">
+    <noscript><p class="calc-note">This calculator needs JavaScript enabled to convert times.</p></noscript>
     <form id="f" autocomplete="off"><div class="calc-grid">
       <div class="field"><label for="dist">Distance</label>
         <select id="dist"><option value="100">100</option><option value="200" selected>200</option><option value="400">400</option>
@@ -454,7 +457,8 @@ sync();
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://timeswimconvertor.com/#website","url":"https://timeswimconvertor.com/","name":"TimeSwimConvertor","inLanguage":"en"},
-{"@type":"WebPage","@id":"https://timeswimconvertor.com/split-calculator#webpage","url":"https://timeswimconvertor.com/split-calculator","name":"Swim Split Calculator","isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/split-calculator#breadcrumb"}},
+{"@type":"Organization","@id":"https://timeswimconvertor.com/#organization","name":"TimeSwimConvertor","url":"https://timeswimconvertor.com/","logo":{"@type":"ImageObject","url":"https://timeswimconvertor.com/favicon.svg"}},
+{"@type":"WebPage","@id":"https://timeswimconvertor.com/split-calculator#webpage","url":"https://timeswimconvertor.com/split-calculator","name":"Swim Split Calculator","datePublished":"2026-11-26","dateModified":"2026-11-29","author":{"@id":"https://timeswimconvertor.com/#organization"},"publisher":{"@id":"https://timeswimconvertor.com/#organization"},"isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/split-calculator#breadcrumb"}},
 {"@type":"BreadcrumbList","@id":"https://timeswimconvertor.com/split-calculator#breadcrumb","itemListElement":[
  {"@type":"ListItem","position":1,"name":"Swim time converter","item":"https://timeswimconvertor.com/"},
  {"@type":"ListItem","position":2,"name":"Split calculator","item":"https://timeswimconvertor.com/split-calculator"}]},

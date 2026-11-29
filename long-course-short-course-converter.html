@@ -56,6 +56,7 @@ a{color:#0a6ea8}a:hover{color:#064c75}
 .hero .wrap{position:relative;z-index:1}
 .hero h1{color:#fff;max-width:16ch}
 .hero-sub{margin:.75rem 0 0;max-width:52ch;color:#bcd6e9;font-size:1rem}
+.byline{margin:.55rem 0 0;font-size:.82rem;color:#8fb6d3}
 
 /* calculator — compact */
 .calc{margin-top:1.5rem;max-width:860px;background:#fff;color:#15212e;border-radius:14px;padding:clamp(.85rem,2.1vw,1.2rem);box-shadow:0 1px 2px rgba(9,30,50,.1),0 14px 34px -12px rgba(5,22,38,.42)}
@@ -211,8 +212,11 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
   <div class="wrap">
     <h1>Long Course to Short Course Converter</h1>
     <p class="hero-sub">Pick a direction, enter your time. 50&nbsp;m to 25&nbsp;m or 25&nbsp;yards, and back again.</p>
+    <p class="byline">By TimeSwimConvertor · Last updated 29 November 2026</p>
 
     <div class="calc">
+
+      <noscript><p class="calc-note">This calculator needs JavaScript enabled to convert times.</p></noscript>
       <form id="f" autocomplete="off">
         <div class="dirgrid">
           <div class="field">
@@ -696,12 +700,13 @@ sync();
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://timeswimconvertor.com/#website","url":"https://timeswimconvertor.com/","name":"TimeSwimConvertor","inLanguage":"en"},
-{"@type":"WebPage","@id":"https://timeswimconvertor.com/long-course-short-course-converter#webpage","url":"https://timeswimconvertor.com/long-course-short-course-converter","name":"Long Course to Short Course Converter — LCM, SCM & SCY","isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"description":"Convert a long course time to short course in one click — 50 m to 25 m or 25 yards, and back.","breadcrumb":{"@id":"https://timeswimconvertor.com/long-course-short-course-converter#breadcrumb"}},
+{"@type":"Organization","@id":"https://timeswimconvertor.com/#organization","name":"TimeSwimConvertor","url":"https://timeswimconvertor.com/","logo":{"@type":"ImageObject","url":"https://timeswimconvertor.com/favicon.svg"}},
+{"@type":"WebPage","@id":"https://timeswimconvertor.com/long-course-short-course-converter#webpage","url":"https://timeswimconvertor.com/long-course-short-course-converter","name":"Long Course to Short Course Converter — LCM, SCM & SCY","datePublished":"2026-11-26","dateModified":"2026-11-29","author":{"@id":"https://timeswimconvertor.com/#organization"},"publisher":{"@id":"https://timeswimconvertor.com/#organization"},"isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"description":"Convert a long course time to short course in one click — 50 m to 25 m or 25 yards, and back.","breadcrumb":{"@id":"https://timeswimconvertor.com/long-course-short-course-converter#breadcrumb"}},
 {"@type":"BreadcrumbList","@id":"https://timeswimconvertor.com/long-course-short-course-converter#breadcrumb","itemListElement":[
  {"@type":"ListItem","position":1,"name":"Swim time converter","item":"https://timeswimconvertor.com/"},
  {"@type":"ListItem","position":2,"name":"Long course to short course","item":"https://timeswimconvertor.com/long-course-short-course-converter"}]},
 {"@type":"WebApplication","name":"Long Course to Short Course Converter","url":"https://timeswimconvertor.com/long-course-short-course-converter","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
-{"@type":"VideoObject","name":"Long course to short course — how the conversion works","description":"A narrated explainer: why the distance is unchanged between a 50-metre and a 25-metre pool, the turn value for each stroke, a worked 200 breaststroke conversion, and the extra 1.11 divide needed for short course yards.","thumbnailUrl":"https://timeswimconvertor.com/long-short-course-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M19S","contentUrl":"https://timeswimconvertor.com/long-short-course-explainer.mp4","embedUrl":"https://timeswimconvertor.com/long-course-short-course-converter#top"},
+{"@type":"VideoObject","name":"Long course to short course — how the conversion works","description":"A narrated explainer: why the distance is unchanged between a 50-metre and a 25-metre pool, the turn value for each stroke, a worked 200 breaststroke conversion, and the extra 1.11 divide needed for short course yards.","thumbnailUrl":"https://timeswimconvertor.com/long-short-course-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M19S","contentUrl":"https://timeswimconvertor.com/long-short-course-explainer.mp4"},
 {"@type":"FAQPage","@id":"https://timeswimconvertor.com/long-course-short-course-converter#faq","mainEntity":[
 {"@type":"Question","name":"How do you convert long course to short course?","acceptedAnswer":{"@type":"Answer","text":"Subtract the turn value for every wall you gain. Going from a 50-metre pool to a 25-metre pool, a 100 freestyle gains two walls at 0.8 seconds each, so you take off 1.6 seconds. For a 25-yard pool, take the seconds off first and then divide by 1.11."}},
 {"@type":"Question","name":"Is short course always faster than long course?","acceptedAnswer":{"@type":"Answer","text":"For the same distance, yes. A 100 in a 25-metre pool gives you two more walls than a 100 long course, and a push-off is faster than swimming, so the short course time is lower. How much lower depends on the stroke - 1.2 seconds for backstroke, 2.0 for breaststroke."}},

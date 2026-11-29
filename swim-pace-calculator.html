@@ -56,6 +56,7 @@ a{color:#0a6ea8}a:hover{color:#064c75}
 .hero .wrap{position:relative;z-index:1}
 .hero h1{color:#fff;max-width:16ch}
 .hero-sub{margin:.75rem 0 0;max-width:52ch;color:#bcd6e9;font-size:1rem}
+.byline{margin:.55rem 0 0;font-size:.82rem;color:#8fb6d3}
 
 /* calculator — compact */
 .calc{margin-top:1.5rem;max-width:860px;background:#fff;color:#15212e;border-radius:14px;padding:clamp(.85rem,2.1vw,1.2rem);box-shadow:0 1px 2px rgba(9,30,50,.1),0 14px 34px -12px rgba(5,22,38,.42)}
@@ -201,7 +202,9 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <section class="hero"><div class="wrap">
   <h1>Swim Pace Calculator</h1>
   <p class="hero-sub">Enter any distance and time. Get your pace per 100, your speed, and the splits that go with it.</p>
+  <p class="byline">By TimeSwimConvertor · Last updated 29 November 2026</p>
   <div class="calc">
+    <noscript><p class="calc-note">This calculator needs JavaScript enabled to convert times.</p></noscript>
     <form id="f" autocomplete="off"><div class="calc-grid">
       <div class="field"><label for="dist">Distance</label>
         <select id="dist"><option value="50">50</option><option value="100">100</option><option value="200">200</option>
@@ -365,7 +368,7 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <p>Retest every six to eight weeks. If your CSS pace drops, your endurance has improved even if your race times have not caught up yet.</p>
 
 <h3 id="css-zones">Training paces from your CSS</h3>
-<p>Coaches often set sets as CSS plus or minus a few seconds per 100. The offsets below are the convention published by <a href="https://www.oxygenaddict.com/swim-pacing" rel="noopener">Oxygen Addict</a>, shown for an example CSS of 1:30. Other coaches use different bands.</p>
+<p>Coaches often set sets as CSS plus or minus a few seconds per 100. The offsets below are the convention published by <a href="https://www.oxygenaddict.com/swim-pacing" rel="noopener" target="_blank">Oxygen Addict</a>, shown for an example CSS of 1:30. Other coaches use different bands.</p>
 <table>
   <caption>Example training paces for a CSS of 1:30 per 100.</caption>
   <thead><tr><th>Effort</th><th>Compared with CSS</th><th>Pace per 100</th></tr></thead>
@@ -526,12 +529,13 @@ sync();
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://timeswimconvertor.com/#website","url":"https://timeswimconvertor.com/","name":"TimeSwimConvertor","inLanguage":"en"},
-{"@type":"WebPage","@id":"https://timeswimconvertor.com/swim-pace-calculator#webpage","url":"https://timeswimconvertor.com/swim-pace-calculator","name":"Swim Pace Calculator — Pace per 100, Speed & Splits","isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/swim-pace-calculator#breadcrumb"}},
+{"@type":"Organization","@id":"https://timeswimconvertor.com/#organization","name":"TimeSwimConvertor","url":"https://timeswimconvertor.com/","logo":{"@type":"ImageObject","url":"https://timeswimconvertor.com/favicon.svg"}},
+{"@type":"WebPage","@id":"https://timeswimconvertor.com/swim-pace-calculator#webpage","url":"https://timeswimconvertor.com/swim-pace-calculator","name":"Swim Pace Calculator — Pace per 100, Speed & Splits","datePublished":"2026-11-26","dateModified":"2026-11-29","author":{"@id":"https://timeswimconvertor.com/#organization"},"publisher":{"@id":"https://timeswimconvertor.com/#organization"},"isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/swim-pace-calculator#breadcrumb"}},
 {"@type":"BreadcrumbList","@id":"https://timeswimconvertor.com/swim-pace-calculator#breadcrumb","itemListElement":[
  {"@type":"ListItem","position":1,"name":"Swim time converter","item":"https://timeswimconvertor.com/"},
  {"@type":"ListItem","position":2,"name":"Swim pace calculator","item":"https://timeswimconvertor.com/swim-pace-calculator"}]},
 {"@type":"WebApplication","name":"Swim Pace Calculator","url":"https://timeswimconvertor.com/swim-pace-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
-{"@type":"VideoObject","name":"Swim pace explained — pace per 100, speed and CSS","description":"A narrated guide to swim pace: what pace per 100 means, how it differs from speed, why pace slows as the distance grows, and how the critical swim speed test sets your training pace.","thumbnailUrl":"https://timeswimconvertor.com/swim-pace-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M19S","contentUrl":"https://timeswimconvertor.com/swim-pace-explainer.mp4","embedUrl":"https://timeswimconvertor.com/swim-pace-calculator#top"},
+{"@type":"VideoObject","name":"Swim pace explained — pace per 100, speed and CSS","description":"A narrated guide to swim pace: what pace per 100 means, how it differs from speed, why pace slows as the distance grows, and how the critical swim speed test sets your training pace.","thumbnailUrl":"https://timeswimconvertor.com/swim-pace-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M19S","contentUrl":"https://timeswimconvertor.com/swim-pace-explainer.mp4"},
 {"@type":"FAQPage","@id":"https://timeswimconvertor.com/swim-pace-calculator#faq","mainEntity":[
 {"@type":"Question","name":"How do you calculate swim pace?","acceptedAnswer":{"@type":"Answer","text":"Divide your total time in seconds by the number of hundreds in the distance. A 6:00 400 is 360 seconds over four hundreds, which is 90 seconds, or 1:30 per 100."}},
 {"@type":"Question","name":"What is a good or average swim pace per 100m?","acceptedAnswer":{"@type":"Answer","text":"It depends on the distance and the swimmer. As a rough guide for freestyle over a sustained swim, around 2:00 per 100 m is a comfortable lap swimmer, 1:40 is a solid club swimmer, 1:25 is competitive masters, and under 1:10 is national level."}},

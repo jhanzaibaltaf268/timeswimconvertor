@@ -56,6 +56,7 @@ a{color:#0a6ea8}a:hover{color:#064c75}
 .hero .wrap{position:relative;z-index:1}
 .hero h1{color:#fff;max-width:16ch}
 .hero-sub{margin:.75rem 0 0;max-width:52ch;color:#bcd6e9;font-size:1rem}
+.byline{margin:.55rem 0 0;font-size:.82rem;color:#8fb6d3}
 
 /* calculator — compact */
 .calc{margin-top:1.5rem;max-width:860px;background:#fff;color:#15212e;border-radius:14px;padding:clamp(.85rem,2.1vw,1.2rem);box-shadow:0 1px 2px rgba(9,30,50,.1),0 14px 34px -12px rgba(5,22,38,.42)}
@@ -201,7 +202,9 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <section class="hero"><div class="wrap">
   <h1>FINA Points Calculator</h1>
   <p class="hero-sub">Score any swim on the World Aquatics points scale, using the official 2026 base times.</p>
+  <p class="byline">By TimeSwimConvertor · Last updated 29 November 2026</p>
   <div class="calc">
+    <noscript><p class="calc-note">This calculator needs JavaScript enabled to convert times.</p></noscript>
     <form id="f" autocomplete="off"><div class="calc-grid">
       <div class="field"><label for="course">Course</label>
         <select id="course"><option value="LCM" selected>Long course — 50 m</option><option value="SCM">Short course — 25 m</option></select></div>
@@ -330,7 +333,7 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <p>The calculator shows that ladder automatically, so you can see what 500, 600, 700 and 800 points look like in your own event.</p>
 
 <h2 id="wa-calc">How to use the World Aquatics points calculator</h2>
-<p>Pick long course or short course, then men or women, the event and your time. The score appears with the base time used and the times needed for 500 to 900 points. For the governing tables, see the official <a href="https://www.worldaquatics.com/swimming/points" rel="noopener">World Aquatics swimming points page</a>.</p>
+<p>Pick long course or short course, then men or women, the event and your time. The score appears with the base time used and the times needed for 500 to 900 points. For the governing tables, see the official <a href="https://www.worldaquatics.com/swimming/points" rel="noopener" target="_blank">World Aquatics swimming points page</a>.</p>
 <h2 id="points-time">Points to time chart (2026, long course)</h2>
 <p>Because scores are rounded down, each figure here is the slowest time, to a hundredth, that still earns the points.</p>
 <h3 id="pt-men">Men</h3>
@@ -521,12 +524,13 @@ sync();
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://timeswimconvertor.com/#website","url":"https://timeswimconvertor.com/","name":"TimeSwimConvertor","inLanguage":"en"},
-{"@type":"WebPage","@id":"https://timeswimconvertor.com/fina-points-calculator#webpage","url":"https://timeswimconvertor.com/fina-points-calculator","name":"FINA Points Calculator — 2026 World Aquatics Points","isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/fina-points-calculator#breadcrumb"}},
+{"@type":"Organization","@id":"https://timeswimconvertor.com/#organization","name":"TimeSwimConvertor","url":"https://timeswimconvertor.com/","logo":{"@type":"ImageObject","url":"https://timeswimconvertor.com/favicon.svg"}},
+{"@type":"WebPage","@id":"https://timeswimconvertor.com/fina-points-calculator#webpage","url":"https://timeswimconvertor.com/fina-points-calculator","name":"FINA Points Calculator — 2026 World Aquatics Points","datePublished":"2026-11-26","dateModified":"2026-11-29","author":{"@id":"https://timeswimconvertor.com/#organization"},"publisher":{"@id":"https://timeswimconvertor.com/#organization"},"isPartOf":{"@id":"https://timeswimconvertor.com/#website"},"breadcrumb":{"@id":"https://timeswimconvertor.com/fina-points-calculator#breadcrumb"}},
 {"@type":"BreadcrumbList","@id":"https://timeswimconvertor.com/fina-points-calculator#breadcrumb","itemListElement":[
  {"@type":"ListItem","position":1,"name":"Swim time converter","item":"https://timeswimconvertor.com/"},
  {"@type":"ListItem","position":2,"name":"FINA points calculator","item":"https://timeswimconvertor.com/fina-points-calculator"}]},
 {"@type":"WebApplication","name":"FINA Points Calculator","url":"https://timeswimconvertor.com/fina-points-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
-{"@type":"VideoObject","name":"FINA points explained — the World Aquatics scoring formula","description":"A narrated guide to World Aquatics points: where the base time comes from, why the formula is cubed, what a score means, and why the same swim scores less each year.","thumbnailUrl":"https://timeswimconvertor.com/fina-points-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M27S","contentUrl":"https://timeswimconvertor.com/fina-points-explainer.mp4","embedUrl":"https://timeswimconvertor.com/fina-points-calculator#top"},
+{"@type":"VideoObject","name":"FINA points explained — the World Aquatics scoring formula","description":"A narrated guide to World Aquatics points: where the base time comes from, why the formula is cubed, what a score means, and why the same swim scores less each year.","thumbnailUrl":"https://timeswimconvertor.com/fina-points-explainer-poster.jpg","uploadDate":"2026-11-26","duration":"PT1M27S","contentUrl":"https://timeswimconvertor.com/fina-points-explainer.mp4"},
 {"@type":"FAQPage","@id":"https://timeswimconvertor.com/fina-points-calculator#faq","mainEntity":[
 {"@type":"Question","name":"What are FINA points?","acceptedAnswer":{"@type":"Answer","text":"A single scale for comparing swims across different events, distances, strokes, genders and pool sizes. Each event has an official base time worth 1000 points, and your swim scores 1000 x (base divided by your time) cubed. They are now officially called World Aquatics points."}},
 {"@type":"Question","name":"How are FINA points calculated?","acceptedAnswer":{"@type":"Answer","text":"Divide the base time by your time, cube the result, multiply by 1000 and round down. For a 53.50 in the men's long course 100 freestyle against a 46.40 base, that is 652 points."}},

@@ -1,0 +1,14 @@
+# TimeSwimConvertor
+
+> Free swimming time converters for SCY, SCM and LCM. Convert times between
+> 25-yard, 25-metre and 50-metre pools, with pace, splits and FINA points tools.
+
+- [Swim Time Converter](https://timeswimconvertor.com/): Convert a swim time between SCY, SCM and LCM, every stroke, with official USA Swimming turn values.
+- [Long Course to Short Course Converter](https://timeswimconvertor.com/long-course-short-course-converter): 50 m to 25 m or 25 yards, and back again.
+- [Yards to Meters Swim Converter](https://timeswimconvertor.com/yards-to-meters): A 25-yard time in a 25-metre or 50-metre pool, and back the other way.
+- [UK Swim Time Converter](https://timeswimconvertor.com/uk-swim-converter): Short course to long course with the British Swimming equivalent time algorithm.
+- [Swim Pace Calculator](https://timeswimconvertor.com/swim-pace-calculator): Pace per 100, speed and splits from any distance and time.
+- [Swim Split Calculator](https://timeswimconvertor.com/split-calculator): Splits for a target time.
+- [FINA Points Calculator](https://timeswimconvertor.com/fina-points-calculator): Score any swim on the World Aquatics points scale, official 2026 base times.
+- [Laps in a Mile Swimming](https://timeswimconvertor.com/laps-in-a-mile-swimming): How many laps is a mile, by pool and by what a lap means.
+- [About TimeSwimConvertor](https://timeswimconvertor.com/about): What this site is, and where its numbers come from.
