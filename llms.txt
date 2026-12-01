@@ -11,4 +11,9 @@
 - [Swim Split Calculator](https://timeswimconvertor.com/split-calculator): Splits for a target time.
 - [FINA Points Calculator](https://timeswimconvertor.com/fina-points-calculator): Score any swim on the World Aquatics points scale, official 2026 base times.
 - [Laps in a Mile Swimming](https://timeswimconvertor.com/laps-in-a-mile-swimming): How many laps is a mile, by pool and by what a lap means.
+- [SWOLF Calculator](https://timeswimconvertor.com/swolf-calculator): Strokes plus time per length, with a rating table and tips to swim more efficiently.
+- [Critical Swim Speed Calculator](https://timeswimconvertor.com/critical-swim-speed-calculator): CSS pace per 100 from 400 m and 200 m time trials, with training zones for every session.
+- [Swimming Calorie Calculator](https://timeswimconvertor.com/swimming-calorie-calculator): Calories burned by weight, stroke and time, with MET estimates for easy, moderate and vigorous swimming.
+- [Triathlon Swim Calculator](https://timeswimconvertor.com/triathlon-swim-calculator): Swim split from pace and distance, with sprint, Olympic, 70.3 and Ironman presets.
+- [Open Water Swim Pace Calculator](https://timeswimconvertor.com/open-water-swim-pace-calculator): Pace per 100 m and per 100 yd for any distance and time, plus speed and finish times for common courses.
 - [About TimeSwimConvertor](https://timeswimconvertor.com/about): What this site is, and where its numbers come from.
