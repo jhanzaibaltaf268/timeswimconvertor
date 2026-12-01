@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Critical Swim Speed Test — Protocol, Formula &amp; Zones</title>
+<meta name="description" content="How to do the critical swim speed test: the 400 and 200 protocol, the CSS formula with worked examples, training zones and triathlon predictions from your CSS.">
+<link rel="canonical" href="https://timeswimconvertor.com/critical-swim-speed-test">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0b2b45">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TimeSwimConvertor">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://timeswimconvertor.com/critical-swim-speed-test">
+<meta property="og:title" content="Critical Swim Speed Test — Protocol, Formula &amp; Zones">
+<meta property="og:description" content="How to do the critical swim speed test: the 400 and 200 protocol, the CSS formula with worked examples, training zones and triathlon predictions from your CSS.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Critical Swim Speed Test — Protocol, Formula &amp; Zones">
+<meta name="twitter:description" content="How to do the critical swim speed test: the 400 and 200 protocol, the CSS formula with worked examples, training zones and triathlon predictions from your CSS.">
+<style>
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#15212e;background:#fff}
+h1,h2,h3{line-height:1.22;letter-spacing:-.021em;margin:0;font-weight:700}
+h1{font-size:clamp(1.85rem,4.8vw,2.85rem);letter-spacing:-.034em}
+h2{font-size:clamp(1.45rem,3.1vw,1.95rem);margin:3.1rem 0 .9rem}
+h3{font-size:clamp(1.11rem,2.1vw,1.28rem);margin:2.1rem 0 .6rem}
+p{margin:0 0 1.05rem}
+a{color:#0a6ea8}a:hover{color:#064c75}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.prose{max-width:720px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* header */
+.site-head{border-bottom:1px solid #e7ecf1;background:#fff}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.02rem;color:#0b2b45;text-decoration:none;letter-spacing:-.02em}
+.brand svg{display:block;flex:none}
+.nav{display:flex;gap:26px;font-size:.93rem}
+.nav a{color:#4a5b6d;text-decoration:none;font-weight:500}
+.nav a:hover{color:#0b2b45}
+.nav a[aria-current]{color:#0b2b45;font-weight:700;box-shadow:inset 0 -2px 0 #5cc5e8}@media(max-width:920px){.site-head .wrap{height:auto;display:block;padding-top:.6rem}.site-head .brand{display:inline-flex;margin-bottom:.1rem}.nav{max-width:100%;min-width:0;gap:1.15rem;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:.5rem 0 .7rem;line-height:1.1}.nav::-webkit-scrollbar{display:none}.nav{-webkit-mask-image:linear-gradient(to right,#000 88%,rgba(0,0,0,.15));mask-image:linear-gradient(to right,#000 88%,rgba(0,0,0,.15))}.nav a{white-space:nowrap;flex:none}}
+
+/* hero */
+.hero{background:linear-gradient(176deg,#0b2b45 0%,#124063 56%,#14506f 100%);color:#fff;padding:clamp(2rem,4.6vw,3.1rem) 0 clamp(2.2rem,5vw,3.2rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px 0;height:120px;background:radial-gradient(120% 100% at 50% 100%,rgba(255,255,255,.07),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;max-width:16ch}
+.hero-sub{margin:.75rem 0 0;max-width:52ch;color:#bcd6e9;font-size:1rem}
+.byline{margin:.55rem 0 0;font-size:.82rem;color:#8fb6d3}
+
+/* calculator — compact */
+.calc{margin-top:1.5rem;max-width:860px;background:#fff;color:#15212e;border-radius:14px;padding:clamp(.85rem,2.1vw,1.2rem);box-shadow:0 1px 2px rgba(9,30,50,.1),0 14px 34px -12px rgba(5,22,38,.42)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:.65rem}
+.field{display:flex;flex-direction:column;gap:.26rem;min-width:0}
+.field label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#5b6d80}
+select,input[type=text]{font:inherit;font-size:.93rem;padding:.46rem .55rem;border:1.5px solid #d3dce5;border-radius:8px;background:#fff;color:#15212e;width:100%;min-width:0}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='7' viewBox='0 0 11 7'%3E%3Cpath d='M1 1l4.5 4.5L10 1' stroke='%235b6d80' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .55rem center;padding-right:1.7rem}
+select:focus,input:focus,summary:focus-visible,.jump:focus-visible{outline:none;border-color:#0a6ea8;box-shadow:0 0 0 3px rgba(10,110,168,.17)}
+.time-row{display:flex;align-items:center;gap:.22rem}
+.time-row input{text-align:center;padding-left:.2rem;padding-right:.2rem;font-variant-numeric:tabular-nums}
+.time-row span{color:#8798a8;font-weight:700;font-size:.9rem}
+.calc-note{margin:.6rem 0 0;font-size:.775rem;color:#6b7c8d}
+.calc-note b{color:#15212e}
+.results{margin-top:.85rem;border-top:1px solid #e7ecf1;padding-top:.85rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:.55rem}
+.res{background:#f4f8fb;border:1px solid #e1ebf3;border-radius:9px;padding:.6rem .7rem}
+.res.is-source{background:#0b2b45;border-color:#0b2b45}
+.res-k{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#5b6d80;display:flex;align-items:center;gap:.35rem}
+.res.is-source .res-k{color:#8fb6d3}
+.res-v{font-size:clamp(1.3rem,3.2vw,1.52rem);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:.05rem;color:#0b2b45}
+.res.is-source .res-v{color:#fff}
+.res-d{font-size:.72rem;color:#6b7c8d;margin-top:.05rem}
+.res.is-source .res-d{color:#8fb6d3}
+.tag{font-size:.56rem;font-weight:700;letter-spacing:.06em;background:#dbe8f2;color:#2d5f84;padding:.08rem .3rem;border-radius:4px}
+.res.is-source .tag{background:rgba(255,255,255,.17);color:#cde3f3}
+.err{margin-top:.8rem;background:#fdf1ee;border:1px solid #f3cfc4;color:#9b3a1d;padding:.6rem .75rem;border-radius:8px;font-size:.85rem}
+
+/* video under the calculator */
+.vidwrap{max-width:860px;margin:1.1rem 0 0}
+.vidhead{display:flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#8fc0dd;margin-bottom:.55rem}
+.vidhead svg{flex:none}
+.vidwrap video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;background:#07223a;box-shadow:0 14px 34px -14px rgba(5,22,38,.55)}
+.vidcap{margin:.5rem 0 0;font-size:.8rem;color:#8fb6d3}
+
+/* layout */
+.body-grid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:clamp(1.5rem,4vw,3.4rem);padding-top:clamp(1.8rem,4vw,3rem);padding-bottom:3.5rem;align-items:start}
+@media(max-width:900px){.body-grid{grid-template-columns:minmax(0,1fr)}}
+.body-grid>*{min-width:0}
+
+/* TOC */
+.toc{border:1px solid #e3eaf1;border-radius:12px;background:#fafcfd;padding:1.05rem 1.15rem}
+@media(min-width:901px){.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow-y:auto}}
+.toc-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.toc-h{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#5b6d80;margin:0}
+.toc-toggle{flex:none;width:26px;height:26px;margin:-4px -5px -4px 0;border:0;border-radius:7px;
+ background:transparent;color:#5b6d80;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.toc-toggle:hover{background:#eef3f8;color:#0b2b45}
+.toc-toggle svg{transition:transform .2s ease}
+.toc[data-min="1"] .toc-toggle svg{transform:rotate(-90deg)}
+.toc[data-min="1"] #toc-list{display:none}
+.toc>ol{margin-top:.6rem}
+@media(prefers-reduced-motion:reduce){.toc-toggle svg{transition:none}}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}
+.toc li{counter-increment:toc;margin:0}
+.toc>ol>li>a{font-weight:600}
+.toc>ol>li>a::before{content:counter(toc) ".";color:#9aabbb;font-weight:700;margin-right:.45rem}
+.toc a{display:block;padding:.3rem 0;color:#33475c;text-decoration:none;font-size:.9rem;line-height:1.42}
+.toc a:hover{color:#0a6ea8}
+.toc ol ol{padding-left:1.15rem}
+.toc ol ol li{counter-increment:none}
+.toc ol ol a{font-size:.855rem;color:#5b6d80;padding:.2rem 0}
+.toc ol ol a::before{content:"–";margin-right:.4rem;color:#b3c1cd}
+
+/* content */
+.lede{font-size:1.1rem;color:#3b4d60}
+h2[id],h3[id]{scroll-margin-top:16px}
+table{border-collapse:collapse;width:100%;margin:1.1rem 0 1.4rem;font-size:.9rem;font-variant-numeric:tabular-nums;display:block;overflow-x:auto}
+caption{text-align:left;font-size:.84rem;color:#6b7c8d;margin-bottom:.45rem}
+th,td{border-bottom:1px solid #e7ecf1;padding:.52rem .7rem;text-align:left;white-space:nowrap}
+th{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.055em;color:#5b6d80;background:#f8fafc}
+tbody tr:hover{background:#fafcfd}
+tbody th{background:#fbfdfe;font-size:.73rem;color:#2d5f84;letter-spacing:.07em}
+.eq{background:#f4f8fb;border-left:3px solid #0a6ea8;border-radius:0 9px 9px 0;padding:.8rem 1rem;margin:1.1rem 0;font-size:.95rem}
+.eq code{font:600 .95em/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#0b2b45}
+.eq p{margin:0 0 .4rem}.eq p:last-child{margin:0}
+ul.plain{padding-left:1.15rem;margin:0 0 1.1rem}
+ul.plain li{margin-bottom:.42rem}
+.callout{background:#fffaf2;border:1px solid #f0e0c6;border-radius:11px;padding:.95rem 1.1rem;margin:1.3rem 0;font-size:.94rem}
+.callout strong{color:#8a5a12}
+
+/* figures: pool diagrams */
+figure{margin:1.3rem 0 1.5rem}
+figure svg{display:block;width:100%;max-width:100%;height:auto;border-radius:11px;background:#0d3a5a}
+figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
+
+/* FAQ accordion */
+.faq{border-top:1px solid #e7ecf1}
+.faq details{border-bottom:1px solid #e7ecf1}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:.8rem;padding:1rem 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0;font-size:1.06rem;flex:1}
+.faq summary:hover h3{color:#0a6ea8}
+.chev{flex:none;margin-top:.22rem;transition:transform .2s ease}
+.faq details[open] .chev{transform:rotate(180deg)}
+.faq details>p{margin:0 0 1.1rem;padding-right:2rem;color:#3b4d60}
+@media(prefers-reduced-motion:reduce){.chev{transition:none}}
+
+/* jump arrow */
+.jump{position:fixed;right:18px;bottom:18px;z-index:40;width:46px;height:46px;border-radius:50%;
+ border:1px solid rgba(255,255,255,.18);background:#0b2b45;color:#fff;cursor:pointer;
+ display:flex;align-items:center;justify-content:center;padding:0;
+ box-shadow:0 6px 20px -4px rgba(5,22,38,.5);transition:transform .2s ease,background .2s ease}
+.jump:hover{background:#14506f;transform:translateY(-2px)}
+.jump svg{transition:transform .25s ease}
+.jump.up svg{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.jump,.jump svg{transition:none}}
+
+
+
+
+.crumb{font-size:.82rem;color:#6b7c8d;padding:.9rem 0 0}
+.crumb a{color:#4a5b6d;text-decoration:none}
+.crumb a:hover{color:#0b2b45}
+.related{border:1px solid #e3eaf1;border-radius:12px;background:#fafcfd;padding:1.1rem 1.25rem;margin:2.4rem 0 0}
+.related p.rh{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#5b6d80;margin:0 0 .6rem}
+.related ul{list-style:none;margin:0;padding:0}
+.related li{margin-bottom:.45rem}
+.related a{font-weight:600;text-decoration:none}
+.related a:hover{text-decoration:underline}
+.related span{color:#6b7c8d;font-weight:400}
+.big-res{margin-top:.9rem;border-top:1px solid #e7ecf1;padding-top:.9rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .9rem}
+.big-res .lbl{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#5b6d80;width:100%}
+.big-res .val{font-size:clamp(2rem,6vw,2.7rem);font-weight:700;letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:#0b2b45;line-height:1.05}
+.big-res .unit{font-size:.9rem;color:#6b7c8d;font-weight:600}
+.big-res .delta{font-size:.85rem;font-weight:700;color:#0a6ea8;background:#eaf3f9;border-radius:6px;padding:.15rem .45rem}
+.subres{margin-top:.7rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:.5rem}
+.sr{background:#f4f8fb;border:1px solid #e1ebf3;border-radius:9px;padding:.5rem .65rem}
+.sr .k{font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#5b6d80}
+.sr .v{font-size:1.08rem;font-weight:700;color:#0b2b45;font-variant-numeric:tabular-nums;margin-top:.05rem}
+.minicalc{border:1px solid #dfe8f0;border-radius:12px;background:#fafcfd;padding:1.05rem 1.15rem;margin:1.3rem 0}
+.minicalc .mh{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#5b6d80;margin:0 0 .7rem}
+.minicalc .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem}
+.minicalc .mout{margin-top:.8rem;border-top:1px solid #e7ecf1;padding-top:.7rem;font-size:.95rem}
+.minicalc .mout b{font-size:1.35rem;color:#0b2b45;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.langsel{position:relative;flex:none;margin-left:14px}.langsel>summary{list-style:none;display:flex;align-items:center;gap:6px;height:33px;padding:0 10px;border:1px solid #dbe3ea;border-radius:9px;background:#fff;color:#33465a;font-size:.84rem;font-weight:600;cursor:pointer;white-space:nowrap;-webkit-user-select:none;user-select:none}.langsel>summary::-webkit-details-marker{display:none}.langsel>summary::marker{content:""}.langsel>summary:hover,.langsel[open]>summary{border-color:#5cc5e8;color:#0b2b45}.langsel .chev{transition:transform .16s ease}.langsel[open] .chev{transform:rotate(180deg)}.langmenu{position:absolute;right:0;top:calc(100% + 7px);z-index:60;min-width:172px;padding:.34rem;background:#fff;border:1px solid #e1e8ee;border-radius:11px;box-shadow:0 16px 34px -14px rgba(11,43,69,.38)}.langmenu a{display:block;padding:.46rem .62rem;border-radius:7px;color:#4a5b6d;text-decoration:none;font-size:.88rem;line-height:1.3}.langmenu a:hover{background:#f2f7fb;color:#0b2b45}.langmenu a.cur{background:#eef6fb;color:#0b2b45;font-weight:700}.site-head .nav{margin-left:auto}@media(max-width:920px){.site-head .wrap{position:relative}.langsel{position:absolute;right:20px;top:.55rem;margin:0}}.sfoot{background:#0b2b45;color:#a9c4da;font-size:.9rem;line-height:1.55;border-top:3px solid #5cc5e8}.sfoot .sfg{display:grid;grid-template-columns:1.5fr 1.2fr 1fr .8fr;gap:2rem;padding-top:2.8rem;padding-bottom:2.2rem}.sfoot a{color:#d5e6f3;text-decoration:none}.sfoot a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}.sfoot a:focus-visible{outline:2px solid #5cc5e8;outline-offset:3px}.sfoot .sfb{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:1.08rem;color:#fff;letter-spacing:-.02em}.sfoot .sfab{margin:.8rem 0 0;max-width:34ch}.sfoot .sfh{margin:0 0 .8rem;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#5cc5e8}.sfoot ul{list-style:none;margin:0;padding:0}.sfoot li{margin:0 0 .55rem}.sfoot [aria-current]{color:#fff;font-weight:700}.sfoot .sfl{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding-top:1.1rem;padding-bottom:1.1rem;border-top:1px solid rgba(255,255,255,.12)}.sfoot .sfl .sfh{margin:0 .6rem 0 0}.sfoot .sfl a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.22rem .8rem;font-size:.85rem}.sfoot .sfl a:hover{border-color:#5cc5e8;text-decoration:none}.sfoot .sfl a[aria-current]{background:#fff;border-color:#fff;color:#0b2b45}.sfoot .sfn{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;padding-bottom:5rem;font-size:.82rem;color:#8fb0c9}.sfoot .sfn p{margin:0 0 .35rem}@media(max-width:860px){.sfoot .sfn{padding-right:78px}.sfoot .sfg{grid-template-columns:1fr 1fr;gap:1.6rem 1.2rem}.sfoot .sfa{grid-column:1/-1}}</style>
+</head>
+<body id="top">
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0b2b45"/><path d="M4 14.4c1.6-1.5 2.9-1.5 4.5 0s2.9 1.5 4.5 0 2.9-1.5 4.5 0" stroke="#5cc5e8" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M4 10.2c1.6-1.5 2.9-1.5 4.5 0s2.9 1.5 4.5 0 2.9-1.5 4.5 0" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".85"/></svg>TimeSwimConvertor</a>
+  <nav class="nav" aria-label="Calculators"><a href="/">Converter</a><a href="/long-course-short-course-converter">LC &#8596; SC</a><a href="/yards-to-meters">Yards &#8596; m</a><a href="/uk-swim-converter">UK / ASA</a><a href="/swim-pace-calculator">Pace</a><a href="/split-calculator">Splits</a><a href="/fina-points-calculator">Points</a><a href="/laps-in-a-mile-swimming">Laps</a></nav><details class="langsel"><summary aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.3 9h17.4M3.3 15h17.4"/><ellipse cx="12" cy="12" rx="4.1" ry="9"/></svg><span>EN</span><svg class="chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8.5l4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="langmenu"><a href="/" class="cur">English</a><a href="/it/">Italiano</a><a href="/es/">Español</a><a href="/pt/">Português</a><a href="/fr/">Français</a><a href="/ja/">日本語</a></div></details>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Critical Swim Speed Test: How to Do It, the Formula &amp; Training Zones</h1>
+  <p class="hero-sub">Two time trials, one number. The CSS test gives you the pace your training should be built around — here is the protocol, the maths and the zones.</p>
+  <p class="byline">By TimeSwimConvertor · Last updated 1 December 2026</p>
+</div></section>
+
+<div class="wrap"><p class="crumb"><a href="/">Swim time converter</a> › Critical swim speed test</p></div>
+
+<div class="wrap body-grid">
+<aside class="toc" aria-labelledby="toc-h">
+  <div class="toc-top"><p class="toc-h" id="toc-h">Table of contents</p>
+  <button class="toc-toggle" id="toctog" type="button" aria-expanded="true" aria-controls="toc-list" aria-label="Hide table of contents" title="Hide table of contents">
+    <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <ol id="toc-list">
+    <li><a href="#what">What critical swim speed is</a></li><li><a href="#protocol">The test protocol, step by step</a></li><li><a href="#mistakes">Mistakes that ruin the test</a></li><li><a href="#formula">The CSS formula and worked examples</a></li><li><a href="#zones">Training zones from your CSS</a></li><li><a href="#triathlon">Predict your triathlon swim from CSS</a></li><li><a href="#good">What is a good CSS pace?</a></li><li><a href="#retest">How often to retest</a></li><li><a href="#faq">Frequently asked questions</a></li>
+  </ol>
+</aside>
+
+<main class="prose">
+<h2 id="what">What critical swim speed is</h2>
+<p class="lede">Critical swim speed — CSS — is the fastest pace you can hold without fatigue running away from you: swimming's version of a runner's threshold pace.</p>
+<p>The idea comes from the same thinking as critical power in cycling: below the threshold your body clears fatigue as fast as it builds it; above it, fatigue accumulates and pace decays. CSS estimates that line from two time trials — the concept goes back to Wakayoshi's work in 1992.</p>
+<p>Think of CSS as your aerobic speed limit: sprint work sits well below it, easy swimming well above it, and threshold sets right on it. One number sets the pace for almost every session you swim.</p>
+
+<h2 id="protocol">The test protocol, step by step</h2>
+<p>You need a pool, a clock, and a day when you are fresh. The test is two all-out time trials: a 400 and a 200. Do it in this order.</p>
+<ul class="plain">
+  <li><strong>Warm up properly.</strong> 400 metres easy, then 4 × 50 m building from easy to firm, with 15 seconds of rest — cold muscles will cost you seconds and risk a strain.</li>
+  <li><strong>Swim the 400 all out.</strong> From a push-off, at the fastest pace you can hold for the whole distance. Do not sprint the first 100 — an even pace gives a truer result. Note the time.</li>
+  <li><strong>Rest until fully recovered.</strong> About ten minutes of easy swimming — the 200 must be a fresh effort, not a tired one. If you are still breathing hard, wait longer.</li>
+  <li><strong>Swim the 200 all out.</strong> Same approach — fastest even pace you can hold for 200 metres. Note the time.</li>
+  <li><strong>Cool down.</strong> 200 metres easy, then stretch. Write both times down before you forget them.</li>
+</ul>
+<p>Use the same pool and the same conditions every time you test. A 25-metre pool and a 50-metre pool give different results because of the turns, and a wetsuit or fins would make the numbers meaningless. If you want a CSS for yards, swim a 400-yard and a 200-yard trial instead — the maths is identical.</p>
+
+<h2 id="mistakes">Mistakes that ruin the test</h2>
+<p><strong>Testing on a tired day.</strong> The test measures your best sustainable pace, so it has to be done fresh. A hard ride the day before, poor sleep or a cold will all push the numbers up — and a CSS from tired trials will set every training pace too slow.</p>
+<p><strong>Uneven pacing.</strong> Starting the 400 like a sprint and fading tells you about sprint speed, not sustainable pace. Aim for even 100 splits — if your first 100 is more than five seconds faster than your last, repeat the test another day.</p>
+<p><strong>Too little rest between trials.</strong> If the 200 starts while you are still recovering, the gap between the two times shrinks — and a smaller gap means a faster CSS, which is a lie your training will expose within a week.</p>
+<p><strong>Drafting or push-off differences.</strong> Swim alone, from a push-off, with no drafting — a racing dive in one trial and a push-off in the other makes the times incomparable.</p>
+
+<h2 id="formula">The CSS formula and worked examples</h2>
+<p>The maths is simple: the 400 takes longer than the 200 because of the extra 200 metres and the pace you lose as distance grows. The gap between the two times is the pace loss over 200 metres — halve it and you have your CSS.</p>
+<div class="eq">
+  <p><code>CSS pace per 100 = (T400 − T200) ÷ 2</code></p>
+  <p>Both times in seconds. Example: <strong>(360 − 165) ÷ 2 = 97.5 seconds = 1:37.5 per 100</strong>.</p>
+</div>
+<p><strong>Worked example 1.</strong> A swimmer does the 400 in 6:00 (360 seconds) and the 200 in 2:45 (165 seconds). Subtract: 360 − 165 = 195. Halve it: 195 ÷ 2 = 97.5 seconds per 100, or 1:37.5 — a speed of 1.03 metres per second, and a 1500 at CSS pace would take 24:23.</p>
+<p><strong>Worked example 2.</strong> A 400 in 6:30 (390 seconds) and a 200 in 3:00 (180 seconds): (390 − 180) ÷ 2 = 105 seconds per 100, or 1:45 — a 1500 at CSS pace takes 26:15.</p>
+<p>Other formats exist — 800 and 400, or 1500 and 400 — and the formula works the same way. The 400 and 200 is the standard because it fits in a normal session and is long enough to be honest. The <a href="/critical-swim-speed-calculator">critical swim speed calculator</a> does the arithmetic from your two times.</p>
+
+<h2 id="zones">Training zones from your CSS</h2>
+<p>Once you have the number, most threshold training is built from it: sets are CSS plus or minus a few seconds per 100. The offsets below are the convention published by Oxygen Addict, for an example CSS of 1:30. Other coaches use different bands.</p>
+<table>
+  <caption>Example training paces for a CSS of 1:30 per 100.</caption>
+  <thead><tr><th>Effort</th><th>Compared with CSS</th><th>Pace per 100</th><th>Typical session</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Easy</th><td>+12 s</td><td>1:42</td><td>Warm-up, recovery, drills</td></tr>
+    <tr><th scope="row">Steady</th><td>+8 s</td><td>1:38</td><td>Long aerobic swims</td></tr>
+    <tr><th scope="row">Moderate</th><td>+4 s</td><td>1:34</td><td>Tempo sets, 200–400 m reps</td></tr>
+    <tr><th scope="row">Hard</th><td>CSS pace</td><td>1:30</td><td>Threshold sets, 100–300 m reps</td></tr>
+    <tr><th scope="row">Very hard</th><td>−4 s</td><td>1:26</td><td>Short speed work, 25–50 m reps</td></tr>
+  </tbody>
+</table>
+<p>The hard zone is where CSS improves: long reps — 200s, 300s, 400s — with short rest, held at CSS pace. If you cannot hold CSS pace to the last rep, the set was too ambitious — slow the target by two seconds and finish it cleanly.</p>
+
+<h2 id="triathlon">Predict your triathlon swim from CSS</h2>
+<p>CSS predicts race times well, because a triathlon swim is swum close to threshold pace. The table gives the swim time for each standard distance at three CSS paces, swum evenly in a pool — add 5 to 10 seconds per 100 for open water, to allow for sighting, waves and traffic.</p>
+<table>
+  <caption>Triathlon swim times at CSS pace, per 100 m.</caption>
+  <thead><tr><th>CSS pace / 100 m</th><th>750 m (sprint)</th><th>1500 m (Olympic)</th><th>1.9 km (middle)</th><th>3.8 km (long)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1:30</th><td>11:15</td><td>22:30</td><td>28:30</td><td>57:00</td></tr>
+    <tr><th scope="row">1:45</th><td>13:08</td><td>26:15</td><td>33:15</td><td>66:30</td></tr>
+    <tr><th scope="row">2:00</th><td>15:00</td><td>30:00</td><td>38:00</td><td>76:00</td></tr>
+  </tbody>
+</table>
+<p>Use it backwards too: a sub-30 Olympic swim needs a CSS of 2:00 per 100 or better. At 2:15, sub-30 is not realistic yet — fifteen seconds per 100 is a season of work, not a race-day tactic.</p>
+
+<h2 id="good">What is a good CSS pace?</h2>
+<p>Topend Sports publishes a benchmarks table that runs from elite — under 1:02 per 100 m — to beginner — over 1:40 per 100 m. Where you fall matters less than the trend: a CSS that drops by two seconds over eight weeks means your endurance has improved.</p>
+<p>Do not compare your CSS with a sprinter's: CSS describes the pace you can hold, not the pace you can hit for one length. A fast 100 with a slow CSS is a sprinter; a slow 100 with a fast CSS is a diesel — and distance racing rewards the diesel.</p>
+
+<h2 id="retest">How often to retest</h2>
+<p>Retest every six to eight weeks, the same way every time: same pool, same warm-up, same rest between trials. Topend Sports suggests 2 to 5 percent over 8 to 12 weeks is realistic for a trained swimmer — for a CSS of 1:40, that is two to five seconds per 100.</p>
+<p>If your CSS has not moved after eight weeks, check the test before blaming the training: was the day fresh, the pacing even, the rest long enough? A bad test gives a bad number, and a bad number sets every session wrong. When the test is clean and the number still does not move, the limiter is usually technique.</p>
+<div class="callout">
+  <p><strong>The one thing to remember:</strong> CSS is the pace you can hold, not the pace you wish you could hold. Train at it honestly and it moves; train above it and it does not.</p>
+</div>
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+  <details open><summary><h3 id="q-what">What is critical swim speed?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>CSS is the fastest pace you can sustain aerobically, estimated from an all-out 400 and an all-out 200. Subtract the 200 time from the 400 time and divide by two — that is your CSS pace per 100. It is swimming’s version of threshold pace.</p></details>
+  <details><summary><h3 id="q-formats">Do I have to use a 400 and a 200 for the CSS test?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>No — 800 and 400, or 1500 and 400, work the same way: subtract the shorter time from the longer one and divide by the distance difference in hundreds. The 400 and 200 is the standard because it fits in a normal session and is long enough to be honest.</p></details>
+  <details><summary><h3 id="q-retest">How often should I retest my CSS?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>Every six to eight weeks, the same way every time: same pool, same warm-up, same rest between trials. An improvement of 2 to 5 percent over 8 to 12 weeks is a realistic target for a trained swimmer.</p></details>
+  <details><summary><h3 id="q-yards">Can I do the CSS test in a yards pool?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>Yes. Swim a 400-yard and a 200-yard trial and use the same formula — the result is your CSS pace per 100 yards. Remember that a yards pace is not the same as a metres pace: a hundred yards is 91.44 metres, so the numbers are not interchangeable.</p></details>
+  <details><summary><h3 id="q-threshold">Is CSS the same as threshold pace?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>More or less. CSS is swimming’s version of the threshold pace runners and cyclists use — the fastest pace you can hold without fatigue running away. Some coaches treat them as the same thing; others keep CSS as its own number because it comes from a specific test.</p></details>
+  <details><summary><h3 id="q-race">Why is my CSS slower than my race pace?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>Because a race is shorter than the distance your CSS is built for, or because you swam it with a wetsuit, a dive start or a draft. Race-day extras — wetsuit, drafting, adrenaline — all make race pace faster than CSS.</p></details>
+  <details><summary><h3 id="q-tri">Can I use CSS to predict my triathlon swim?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>Yes. A triathlon swim is swum close to threshold pace, so your CSS predicts it well — use the table in this guide. Add 5 to 10 seconds per 100 for open water, to allow for sighting, waves and traffic.</p></details>
+</div>
+
+<div class="related"><p class="rh">More tools</p><ul>
+  <li><a href="/critical-swim-speed-calculator">Critical swim speed calculator</a> <span>— CSS pace from 400 m and 200 m trials</span></li><li><a href="/swim-pace-calculator">Swim pace calculator</a> <span>— pace per 100, speed & splits</span></li><li><a href="/split-calculator">Swim split calculator</a> <span>— turn a target time into splits</span></li><li><a href="/triathlon-swim-calculator">Triathlon swim calculator</a> <span>— swim split from pace and distance</span></li>
+</ul></div>
+
+<div class="related"><p class="rh">More guides</p><ul>
+  <li><a href="/how-to-swim-faster-freestyle">How to Swim Faster Freestyle</a> <span>— speed without getting tired</span></li><li><a href="/triathlon-swim-training-plan-beginners">Triathlon Swim Training Plan for Beginners</a> <span>— 12-week plan, sprint to Ironman</span></li><li><a href="/what-is-swolf">What Is SWOLF in Swimming?</a> <span>— good scores, charts & how to lower yours</span></li><li><a href="/swimming-for-weight-loss">Swimming for Weight Loss</a> <span>— how long, how often & calories burned</span></li>
+</ul></div>
+</main></div>
+
+<footer class="sfoot" id="end">
+<div class="wrap sfg">
+<div class="sfa"><a class="sfb" href="/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M4 14.4c1.6-1.5 2.9-1.5 4.5 0s2.9 1.5 4.5 0 2.9-1.5 4.5 0" stroke="#0a6ea8" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M4 10.2c1.6-1.5 2.9-1.5 4.5 0s2.9 1.5 4.5 0 2.9-1.5 4.5 0" stroke="#0b2b45" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>TimeSwimConvertor</a><p class="sfab">Free swimming calculators for swimmers, parents and coaches. The calculators run in your browser, so your times are not sent to a server.</p></div>
+<nav aria-label="Converters"><p class="sfh">Converters</p><ul><li><a href="/">Swim time converter</a></li><li><a href="/long-course-short-course-converter">Long course to short course</a></li><li><a href="/yards-to-meters">Yards to meters</a></li><li><a href="/uk-swim-converter">UK swim time converter</a></li></ul></nav>
+<nav aria-label="Training tools"><p class="sfh">Training tools</p><ul><li><a href="/swim-pace-calculator">Swim pace calculator</a></li><li><a href="/split-calculator">Swim split calculator</a></li><li><a href="/fina-points-calculator">FINA points calculator</a></li><li><a href="/laps-in-a-mile-swimming">Laps in a mile</a></li><li><a href="/swolf-calculator">SWOLF calculator</a></li><li><a href="/critical-swim-speed-calculator">Critical swim speed calculator</a></li><li><a href="/swimming-calorie-calculator">Swimming calorie calculator</a></li><li><a href="/triathlon-swim-calculator">Triathlon swim calculator</a></li><li><a href="/open-water-swim-pace-calculator">Open water swim pace calculator</a></li></ul></nav>
+<nav aria-label="Guides"><p class="sfh">Guides</p><ul><li><a href="/how-to-swim-faster-freestyle">How to swim faster freestyle</a></li><li><a href="/triathlon-swim-training-plan-beginners">Triathlon swim training plan</a></li><li><a href="/what-is-swolf">What is SWOLF?</a></li><li><a href="/critical-swim-speed-test">Critical swim speed test</a></li><li><a href="/swimming-for-weight-loss">Swimming for weight loss</a></li></ul></nav>
+<nav aria-label="Site"><p class="sfh">Site</p><ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+</div>
+<div class="wrap sfl"><p class="sfh">Languages</p><a href="/" hreflang="en" lang="en" aria-current="true">English</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/es/calculadora-ritmo-natacion" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div>
+<div class="wrap sfn"><p>Pace figures are averages over the swim you entered. Training paces are a guide, not a prescription.</p><p>&copy; 2026 TimeSwimConvertor</p></div>
+</footer>
+
+<button class="jump" id="jump" type="button" aria-label="Jump to the bottom of the page">
+  <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.6v10.2M3.6 8.6L8 13l4.4-4.4" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script>
+(function(){"use strict";
+var toc=document.querySelector(".toc"),tog=document.getElementById("toctog");
+function setToc(min){
+  toc.setAttribute("data-min",min?"1":"0");
+  tog.setAttribute("aria-expanded",min?"false":"true");
+  var lbl=(min?"Show":"Hide")+" table of contents";
+  tog.setAttribute("aria-label",lbl);tog.setAttribute("title",lbl);
+  try{localStorage.setItem("tsc-toc",min?"1":"0")}catch(e){}
+}
+try{if(localStorage.getItem("tsc-toc")==="1")setToc(true)}catch(e){}
+tog.addEventListener("click",function(){setToc(toc.getAttribute("data-min")!=="1")});
+var jump=document.getElementById("jump"),up=false;
+function sync(){
+  var y=window.pageYOffset||document.documentElement.scrollTop;
+  var n=y>(document.documentElement.scrollHeight-window.innerHeight)*0.55;
+  if(n===up)return;up=n;jump.classList.toggle("up",up);
+  jump.setAttribute("aria-label",up?"Back to the top of the page":"Jump to the bottom of the page");
+}
+jump.addEventListener("click",function(){window.scrollTo({top:up?0:document.body.scrollHeight,behavior:"smooth"})});
+var tick=false;
+window.addEventListener("scroll",function(){if(tick)return;tick=true;
+  window.requestAnimationFrame(function(){sync();tick=false})},{passive:true});
+sync();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://timeswimconvertor.com/#website",
+   "url": "https://timeswimconvertor.com/",
+   "name": "TimeSwimConvertor",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://timeswimconvertor.com/#organization",
+   "name": "TimeSwimConvertor",
+   "url": "https://timeswimconvertor.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://timeswimconvertor.com/favicon.svg"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://timeswimconvertor.com/critical-swim-speed-test#webpage",
+   "url": "https://timeswimconvertor.com/critical-swim-speed-test",
+   "name": "Critical Swim Speed Test \u2014 Protocol, Formula & Zones",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://timeswimconvertor.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://timeswimconvertor.com/#organization"
+   },
+   "isPartOf": {
+    "@id": "https://timeswimconvertor.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://timeswimconvertor.com/critical-swim-speed-test#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://timeswimconvertor.com/critical-swim-speed-test#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Swim time converter",
+     "item": "https://timeswimconvertor.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Critical Swim Speed Test: How to Do It, the Formula & Training Zones",
+     "item": "https://timeswimconvertor.com/critical-swim-speed-test"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://timeswimconvertor.com/critical-swim-speed-test#article",
+   "headline": "Critical Swim Speed Test: How to Do It, the Formula & Training Zones",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://timeswimconvertor.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://timeswimconvertor.com/#organization"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://timeswimconvertor.com/critical-swim-speed-test#webpage"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://timeswimconvertor.com/critical-swim-speed-test#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is critical swim speed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CSS is the fastest pace you can sustain aerobically, estimated from an all-out 400 and an all-out 200. Subtract the 200 time from the 400 time and divide by two \u2014 that is your CSS pace per 100. It is swimming\u2019s version of threshold pace."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to use a 400 and a 200 for the CSS test?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No \u2014 800 and 400, or 1500 and 400, work the same way: subtract the shorter time from the longer one and divide by the distance difference in hundreds. The 400 and 200 is the standard because it fits in a normal session and is long enough to be honest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should I retest my CSS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every six to eight weeks, the same way every time: same pool, same warm-up, same rest between trials. An improvement of 2 to 5 percent over 8 to 12 weeks is a realistic target for a trained swimmer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I do the CSS test in a yards pool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Swim a 400-yard and a 200-yard trial and use the same formula \u2014 the result is your CSS pace per 100 yards. Remember that a yards pace is not the same as a metres pace: a hundred yards is 91.44 metres, so the numbers are not interchangeable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is CSS the same as threshold pace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "More or less. CSS is swimming\u2019s version of the threshold pace runners and cyclists use \u2014 the fastest pace you can hold without fatigue running away. Some coaches treat them as the same thing; others keep CSS as its own number because it comes from a specific test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my CSS slower than my race pace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because a race is shorter than the distance your CSS is built for, or because you swam it with a wetsuit, a dive start or a draft. Race-day extras \u2014 wetsuit, drafting, adrenaline \u2014 all make race pace faster than CSS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use CSS to predict my triathlon swim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A triathlon swim is swum close to threshold pace, so your CSS predicts it well \u2014 use the table in this guide. Add 5 to 10 seconds per 100 for open water, to allow for sighting, waves and traffic."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</body></html>

@@ -16,4 +16,9 @@
 - [Swimming Calorie Calculator](https://timeswimconvertor.com/swimming-calorie-calculator): Calories burned by weight, stroke and time, with MET estimates for easy, moderate and vigorous swimming.
 - [Triathlon Swim Calculator](https://timeswimconvertor.com/triathlon-swim-calculator): Swim split from pace and distance, with sprint, Olympic, 70.3 and Ironman presets.
 - [Open Water Swim Pace Calculator](https://timeswimconvertor.com/open-water-swim-pace-calculator): Pace per 100 m and per 100 yd for any distance and time, plus speed and finish times for common courses.
+- [How to Swim Faster Freestyle](https://timeswimconvertor.com/how-to-swim-faster-freestyle): Body position, catch, breathing and pacing, with a pace chart and drills that build speed fast.
+- [Triathlon Swim Training Plan](https://timeswimconvertor.com/triathlon-swim-training-plan-beginners): A 12-week triathlon swim training plan for beginners, from the first 400 m to race day.
+- [What Is SWOLF?](https://timeswimconvertor.com/what-is-swolf): How the SWOLF score works, what a good score looks like, a strokes x time chart, and how to lower it.
+- [Critical Swim Speed Test](https://timeswimconvertor.com/critical-swim-speed-test): The 400 and 200 protocol, the CSS formula with worked examples, training zones and triathlon predictions.
+- [Swimming for Weight Loss](https://timeswimconvertor.com/swimming-for-weight-loss): How long and how often to swim to lose weight, with calorie tables and the deficit maths.
 - [About TimeSwimConvertor](https://timeswimconvertor.com/about): What this site is, and where its numbers come from.
