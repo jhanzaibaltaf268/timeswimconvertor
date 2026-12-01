@@ -197,6 +197,11 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
     <li><a href="#what">What a MET is</a></li>
     <li><a href="#formula">The calorie formula</a></li>
     <li><a href="#table">Calories by effort and time</a><ol><li><a href="#per100">Calories per 100 metres</a></li></ol></li>
+    <li><a href="#perkm">Calories per km by stroke</a></li>
+    <li><a href="#thirty">Calories in 30 minutes</a></li>
+    <li><a href="#compare">Swimming vs running vs cycling</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#disagree">Why calculators disagree</a></li>
     <li><a href="#factors">What changes the burn</a></li>
     <li><a href="#weight-loss">Swimming for weight loss</a></li>
     <li><a href="#faq">Frequently asked questions</a></li>
@@ -207,6 +212,7 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <h2 id="what">What a MET is</h2>
 <p class="lede">Calories from swimming are estimated with METs — metabolic equivalents. One MET is the energy you burn sitting still. Swimming at 8 METs burns about eight times that, for every kilogram of body weight, every hour.</p>
 <p>That is why the calculator asks for your weight and your effort, not just your time. A 90 kg swimmer burns more than a 60 kg swimmer doing the same session, and a vigorous session burns far more than an easy one of the same length.</p>
+<p>Entering your weight in kilograms or pounds does not change the maths: the calculator converts pounds to kilograms first (1 lb = 0.4536 kg), then applies the same formula.</p>
 
 <h2 id="formula">The calorie formula</h2>
 <div class="eq">
@@ -216,17 +222,23 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <p>The MET values used here are the published values for swimming effort: easy swimming 6.0, moderate freestyle 8.0, vigorous freestyle 10.0, and butterfly or sprint swimming 13.0. They are estimates from the Compendium of Physical Activities — the standard reference for exercise energy costs — and your real burn will vary around them.</p>
 
 <h2 id="table">Calories by effort and time</h2>
-<p>Calories for a 70 kg swimmer at each effort level. Scale the numbers by your own weight: divide by 70, then multiply by your weight in kilograms.</p>
+<p>Every stroke and effort level has its own MET value, published in the 2024 Compendium of Physical Activities with a code for each activity. The table below is the swimming list for a 70 kg swimmer.</p>
 <table>
-  <caption>Calories burned by a 70 kg swimmer.</caption>
-  <thead><tr><th>Effort (MET)</th><th>15 min</th><th>30 min</th><th>45 min</th><th>60 min</th></tr></thead>
+  <caption>Calories for a 70 kg swimmer (2024 Compendium).</caption>
+  <thead><tr><th>Stroke and effort</th><th>Compendium code</th><th>MET</th><th>Per hour</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Easy (6.0)</th><td>105</td><td>210</td><td>315</td><td>420</td></tr>
-    <tr><th scope="row">Moderate (8.0)</th><td>140</td><td>280</td><td>420</td><td>560</td></tr>
-    <tr><th scope="row">Vigorous (10.0)</th><td>175</td><td>350</td><td>525</td><td>700</td></tr>
-    <tr><th scope="row">Butterfly / sprint (13.0)</th><td>228</td><td>455</td><td>683</td><td>910</td></tr>
+    <tr><th scope="row">Treading water, moderate</th><td>18350</td><td>3.5</td><td>245</td></tr>
+    <tr><th scope="row">Backstroke, recreational</th><td>18255</td><td>4.8</td><td>336</td></tr>
+    <tr><th scope="row">Breaststroke, recreational</th><td>18265</td><td>5.3</td><td>371</td></tr>
+    <tr><th scope="row">Water aerobics</th><td>18355</td><td>5.5</td><td>385</td></tr>
+    <tr><th scope="row">Freestyle, slow / recreational</th><td>18240</td><td>5.8</td><td>406</td></tr>
+    <tr><th scope="row">Freestyle, medium (~50 yd/min)</th><td>18290</td><td>8.0</td><td>560</td></tr>
+    <tr><th scope="row">Freestyle, fast / vigorous</th><td>18230</td><td>9.8</td><td>686</td></tr>
+    <tr><th scope="row">Breaststroke, training / competition</th><td>18260</td><td>10.3</td><td>721</td></tr>
+    <tr><th scope="row">Butterfly</th><td>18270</td><td>13.8</td><td>966</td></tr>
   </tbody>
 </table>
+<p>The same stroke can cost nearly twice as much when swum hard: recreational breaststroke is 5.3 MET, training breaststroke is 10.3. And the calculator above uses rounded presets — easy 6.0, moderate 8.0, vigorous 10.0, butterfly 13.0 — so its butterfly figure sits below the Compendium's 13.8.</p>
 
 <h3 id="per100">Calories per 100 metres</h3>
 <p>Because faster swimming covers more distance in the same time, calories per 100 metres fall as you get faster — even though calories per hour rise. For a 70 kg swimmer at moderate effort (8.0 MET):</p>
@@ -240,17 +252,91 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
   </tbody>
 </table>
 
+<h2 id="perkm">Calories per km by stroke</h2>
+<p>A faster swimmer burns more per hour but less per kilometre. The table gives the cost of one kilometre for a 70 kg swimmer.</p>
+<table>
+  <caption>Calories per kilometre, 70 kg swimmer.</caption>
+  <thead><tr><th>Stroke</th><th>MET</th><th>Pace per 100 m</th><th>Minutes per km</th><th>Calories per km</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Freestyle, moderate</th><td>8.0</td><td>1:30</td><td>15.0</td><td>140</td></tr>
+    <tr><th scope="row">Freestyle, moderate</th><td>8.0</td><td>2:00</td><td>20.0</td><td>187</td></tr>
+    <tr><th scope="row">Freestyle, vigorous</th><td>9.8</td><td>2:00</td><td>20.0</td><td>229</td></tr>
+    <tr><th scope="row">Backstroke, recreational</th><td>4.8</td><td>2:00</td><td>20.0</td><td>112</td></tr>
+    <tr><th scope="row">Breaststroke, recreational</th><td>5.3</td><td>2:00</td><td>20.0</td><td>124</td></tr>
+    <tr><th scope="row">Butterfly</th><td>13.8</td><td>1:30</td><td>15.0</td><td>242</td></tr>
+  </tbody>
+</table>
+
+<h2 id="thirty">Calories in 30 minutes</h2>
+<p>Thirty minutes is the session length most people search for. Each figure is MET × weight × 0.5 hours. Swimmingregimen.com already publishes this exact table.</p>
+<table>
+  <caption>Calories in 30 minutes, by stroke and body weight.</caption>
+  <thead><tr><th>Stroke and effort</th><th>MET</th><th>60 kg</th><th>70 kg</th><th>80 kg</th><th>90 kg</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Breaststroke, recreational</th><td>5.3</td><td>159</td><td>186</td><td>212</td><td>239</td></tr>
+    <tr><th scope="row">Freestyle, slow / recreational</th><td>5.8</td><td>174</td><td>203</td><td>232</td><td>261</td></tr>
+    <tr><th scope="row">Freestyle, medium (~50 yd/min)</th><td>8.0</td><td>240</td><td>280</td><td>320</td><td>360</td></tr>
+    <tr><th scope="row">Butterfly</th><td>13.8</td><td>414</td><td>483</td><td>552</td><td>621</td></tr>
+  </tbody>
+</table>
+
+<h2 id="compare">Swimming vs running vs cycling</h2>
+<p>Swimming holds its own against running and cycling at the same effort, but this comparison is owned by the big health sites — Healthline, GoodRx and Greatist already rank for it. Figures below are from Harvard Health Publishing's 30-minute table for a 155 lb (about 70 kg) person.</p>
+<table>
+  <caption>Calories in 30 minutes for a 155 lb (about 70 kg) person. Source: Harvard Health Publishing.</caption>
+  <thead><tr><th>Activity</th><th>30 minutes</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Swimming, general</th><td>223</td></tr>
+    <tr><th scope="row">Running, 5 mph (12 min/mile)</th><td>298</td></tr>
+    <tr><th scope="row">Cycling, 12–13.9 mph</th><td>298</td></tr>
+    <tr><th scope="row">Swimming laps, vigorous</th><td>372</td></tr>
+    <tr><th scope="row">Running, 6 mph (10 min/mile)</th><td>372</td></tr>
+    <tr><th scope="row">Swimming, butterfly</th><td>409</td></tr>
+    <tr><th scope="row">Cycling, 16–19 mph</th><td>446</td></tr>
+  </tbody>
+</table>
+
+<h2 id="examples">Worked examples</h2>
+<h3 id="example-time">Example 1 — 70 kg, 30 minutes, moderate</h3>
+<div class="eq">
+  <p>30 minutes is 0.5 hours, at 8.0 MET.</p>
+  <p>8.0 × 70 × 0.5 = <strong>280 kcal</strong>.</p>
+</div>
+<h3 id="example-distance">Example 2 — 70 kg, 1 km at 2:00 per 100 m</h3>
+<div class="eq">
+  <p><code>minutes per km = pace per 100 m × 10</code></p>
+  <p>2:00 per 100 m means 1 km takes 1,200 seconds = 20 minutes.</p>
+  <p>8.0 × 70 × (20 ÷ 60) = <strong>187 kcal per km</strong>.</p>
+</div>
+<p>At 1:30 per 100 m the kilometre takes 15 minutes: 8.0 × 70 × (15 ÷ 60) = 140 kcal per km.</p>
+
+<h2 id="disagree">Why calculators disagree</h2>
+<p>Two formula conventions differ by about 5%, and some sites count gross calories while others count net.</p>
+<h3 id="two-formulas">The two formulas</h3>
+<div class="eq">
+  <p><code>calories = MET × weight in kg × hours swum</code></p>
+  <p>For a 70 kg swimmer, 30 minutes, moderate freestyle at 8.0 MET: 8.0 × 70 × 0.5 = <strong>280 kcal</strong>.</p>
+</div>
+<div class="eq">
+  <p><code>calories per minute = MET × 3.5 × weight in kg ÷ 200</code></p>
+  <p>For the same swim: 8.0 × 3.5 × 70 ÷ 200 = 9.8 kcal per minute, × 30 minutes = <strong>294 kcal</strong>.</p>
+</div>
+<p>The gap is 14 kcal on 280, almost exactly 5%. The oxygen version counts 1 MET as 1.05 kcal per kilogram per hour instead of 1.00, because 1 MET means using 3.5 ml of oxygen per kilogram per minute and each litre of oxygen releases about 5 kcal. This page uses the lower, direct formula. If another calculator shows about 5% more, that is why.</p>
+<h3 id="net-gross">Gross vs net calories</h3>
+<p>Gross calories count everything burned, including the energy of sitting still. Net calories subtract that resting burn — 1 MET's worth — so for the same swim net is (8.0 − 1.0) × 70 × 0.5 = 245 kcal, about 12.5% lower. This page reports gross calories.</p>
+
 <h2 id="factors">What changes the burn</h2>
 <ul class="plain">
   <li><strong>Body weight.</strong> The biggest factor after time. Heavier swimmers burn more for the same swim.</li>
   <li><strong>Stroke.</strong> Butterfly costs the most, then freestyle at speed, then backstroke, then breaststroke at an easy pace.</li>
   <li><strong>Efficiency.</strong> A less efficient swimmer burns more per length — good for weight loss, bad for speed. As your stroke improves, the same session costs fewer calories.</li>
-  <li><strong>Water temperature.</strong> Cold water costs a little more, as your body works to stay warm. The effect is small next to effort and time.</li>
+  <li><strong>Water temperature.</strong> Cold water does not measurably raise the burn — 505 kcal in cold water against 517 kcal in warmer water in a direct test — but it raises appetite afterwards by about 44%.</li>
   <li><strong>Rest.</strong> Interval sessions with rest burn slightly less than continuous swimming for the same clock time, because the rest minutes are near resting effort.</li>
 </ul>
 
 <h2 id="weight-loss">Swimming for weight loss</h2>
 <p>Swimming burns roughly 400 to 700 calories an hour for most adults, which puts it next to running and well above walking or easy cycling. But weight loss still comes down to the total: three 45-minute moderate sessions a week is about 1,260 calories a week from swimming, which is roughly a third of a pound of fat per week before any change in eating.</p>
+<p>The deficit maths: a pound of fat is about 3,500 kcal, so losing a pound a week needs a 500 kcal daily deficit. Three swims at 420 kcal cover about 1,260 of that — roughly a third; the rest has to come from food, or a fourth swim.</p>
 <div class="callout">
   <p><strong>Do not eat back the estimate:</strong> calorie calculators are estimates, and they run high for efficient swimmers. Treat the number as a guide for comparing sessions, not as an exact budget.</p>
 </div>
@@ -258,18 +344,22 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <div class="faq">
   <details open><summary><h3 id="q-accurate">How accurate is this swimming calorie calculator?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>It is an estimate, good to about 10 to 20 percent for most swimmers. It uses published MET values for swimming effort, which are averages across many people. Your real burn depends on your stroke, efficiency, speed and body composition.</p></details>
+  <details><summary><h3 id="q-disagree">Why does this calculator give lower numbers than some other sites?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>This page uses calories = MET × weight in kg × hours: 280 kcal for a 70 kg, 30-minute, 8.0-MET swim. Some calculators use MET × 3.5 × weight ÷ 200 per minute instead: 294 kcal, about 5% higher. Some also report net calories, resting burn subtracted, about 12.5% lower again. Check which convention a site uses before comparing numbers.</p></details>
   <details><summary><h3 id="q-stroke">Does the stroke change the calories burned?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>Yes. Butterfly costs the most, then fast freestyle, then backstroke, then breaststroke at an easy pace. The difference between strokes at the same effort is smaller than the difference between easy and vigorous swimming, which is why the calculator asks for effort first.</p></details>
   <details><summary><h3 id="q-run">Does swimming burn more calories than running?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>Per hour, vigorous swimming and running are close — around 600 to 800 calories an hour for most adults. Running burns a little more per hour at the same effort, but swimming lets many people train longer without joint stress, which evens it out over a week.</p></details>
   <details><summary><h3 id="q-cold">Do you burn more calories in cold water?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>A little. Your body spends energy staying warm, but the effect is small next to effort and duration — a few percent, not double. Cold water mostly matters because it can cut sessions short.</p></details>
+  <p>No, not measurably. In a direct test reported by burnweek.fit, swimmers burned 505 kcal in cold water against 517 kcal in warmer water — effectively the same — while appetite afterwards rose about 44%. Cold water does not burn extra calories; it can make you eat more afterwards.</p></details>
   <details><summary><h3 id="q-distance">Do I need to enter a distance?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>No. Calories come from effort, weight and time, so the distance field is optional. Enter it if you want the extra figure — calories per 100 metres — which is useful for comparing sessions of different lengths.</p></details>
   <details><summary><h3 id="q-after">Is there an afterburn from swimming?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>Yes, but it is modest. Hard interval sessions raise your metabolism for an hour or two afterwards, adding roughly 5 to 10 percent on top of the session itself. Easy continuous swimming has almost no afterburn.</p></details>
   <details><summary><h3 id="q-loss">How much swimming do I need to lose weight?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>Three 45-minute moderate sessions a week burns roughly 1,260 calories a week for a 70 kg swimmer, which is about a third of a pound of fat per week. Combine it with food changes — exercise alone is a slow route to weight loss.</p></details>
+  <details><summary><h3 id="q-belly">Does swimming burn belly fat?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>Swimming burns calories all over, and fat comes off all over — no stroke or session targets belly fat. Spot reduction is a myth. Swimming helps because it burns a lot of calories per hour and is easy on the joints, but the fat loss comes from the overall calorie deficit.</p></details>
 </div>
 
 <div class="related"><p class="rh">More tools</p><ul>
@@ -442,6 +532,14 @@ sync();
     },
     {
      "@type": "Question",
+     "name": "Why does this calculator give lower numbers than some other sites?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "This page uses calories = MET × weight in kg × hours: 280 kcal for a 70 kg, 30-minute, 8.0-MET swim. Some calculators use MET × 3.5 × weight ÷ 200 per minute instead: 294 kcal, about 5% higher. Some also report net calories, resting burn subtracted, about 12.5% lower again. Check which convention a site uses before comparing numbers."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Does the stroke change the calories burned?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -461,7 +559,7 @@ sync();
      "name": "Do you burn more calories in cold water?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A little. Your body spends energy staying warm, but the effect is small next to effort and duration — a few percent, not double. Cold water mostly matters because it can cut sessions short."
+      "text": "No, not measurably. In a direct test reported by burnweek.fit, swimmers burned 505 kcal in cold water against 517 kcal in warmer water — effectively the same — while appetite afterwards rose about 44%. Cold water does not burn extra calories; it can make you eat more afterwards."
      }
     },
     {
@@ -486,6 +584,14 @@ sync();
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Three 45-minute moderate sessions a week burns roughly 1,260 calories a week for a 70 kg swimmer, which is about a third of a pound of fat per week. Combine it with food changes — exercise alone is a slow route to weight loss."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does swimming burn belly fat?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Swimming burns calories all over, and fat comes off all over — no stroke or session targets belly fat. Spot reduction is a myth. Swimming helps because it burns a lot of calories per hour and is easy on the joints, but the fat loss comes from the overall calorie deficit."
      }
     }
    ]

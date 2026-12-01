@@ -196,10 +196,17 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
   <ol id="toc-list">
     <li><a href="#what">What open water pace means</a></li>
     <li><a href="#how">How to calculate open water pace</a></li>
-    <li><a href="#courses">Common open water distances</a></li>
-    <li><a href="#pool-vs-ow">Why open water pace is slower than pool pace</a></li>
-    <li><a href="#measure">How to measure an open water swim</a></li>
-    <li><a href="#pacing">Pacing a long open water swim</a></li>
+    <li><a href="#worked-example">Worked example</a></li>
+    <li><a href="#courses">Common distances</a></li>
+    <li><a href="#finish-chart">Finish-time chart</a></li>
+    <li><a href="#pool-vs-ow">Why open water is slower</a></li>
+    <li><a href="#wetsuit">Wetsuit effect</a></li>
+    <li><a href="#sighting">Sighting and drafting</a></li>
+    <li><a href="#measure">Measuring an open water swim</a></li>
+    <li><a href="#cut-offs">Cut-offs</a></li>
+    <li><a href="#cold-water">Cold water</a></li>
+    <li><a href="#stroke-rate">Stroke rate by pace</a></li>
+    <li><a href="#pacing">Pacing a long swim</a></li>
     <li><a href="#faq">Frequently asked questions</a></li>
   </ol>
 </aside>
@@ -215,6 +222,16 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
   <p>Worked example: <strong>1.9 km in 35:00 (2100 seconds)</strong> is 2100 ÷ 19 = <strong>110.5 seconds, or 1:50.5 per 100 m</strong>.</p>
 </div>
 <p>For pace per 100 yards, multiply the metres pace by 0.9144: 1:50.5 per 100 m is about 1:41.1 per 100 yd for the same speed. The calculator shows both.</p>
+
+<h2 id="worked-example">Worked example: 1.9 km in 35:00</h2>
+<p>A triathlete swims 1.9 km in 35:00 — a real open-water swim, not a pool pace:</p>
+<ul class="plain">
+  <li><strong>Seconds.</strong> 35:00 = 35 × 60 = 2,100.</li>
+  <li><strong>Hundreds.</strong> 1,900 ÷ 100 = 19.</li>
+  <li><strong>Divide.</strong> 2,100 ÷ 19 = 110.5 seconds, or <strong>1:50.5 per 100 m</strong>.</li>
+  <li><strong>Speed.</strong> 1.9 ÷ (2,100 ÷ 3,600) = <strong>3.26 km/h</strong>.</li>
+</ul>
+<p>That 1:50.5 includes every sighting lift, wave and metre swum off-line — the calculator above gives the same answer.</p>
 
 <h2 id="courses">Common open water distances</h2>
 <p>Open water events come in a wider range of distances than pool racing, from short 1 km swims to marathon distances.</p>
@@ -232,19 +249,80 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
   </tbody>
 </table>
 
+<h2 id="finish-chart">Open water finish-time chart</h2>
+<p>Read across from your pace per 100 m to your finish time. Two things other pace charts lack: 5 km and 10 km columns, and a wetsuit column for every distance. The wetsuit column assumes +8% velocity — an estimate inside the +3.2–12.9% range published by Gay et al. (2022). All times assume an even pace.</p>
+<table>
+  <caption>Finish times by pace per 100 m (wetsuit: +8% velocity).</caption>
+  <thead><tr><th>Pace / 100 m</th><th>750 m</th><th>750 m wetsuit</th><th>1500 m</th><th>1500 m wetsuit</th><th>1.9 km</th><th>1.9 km wetsuit</th><th>3.8 km</th><th>3.8 km wetsuit</th><th>5 km</th><th>5 km wetsuit</th><th>10 km</th><th>10 km wetsuit</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1:30</th><td>11:15</td><td>10:25</td><td>22:30</td><td>20:50</td><td>28:30</td><td>26:23</td><td>57:00</td><td>52:47</td><td>1:15:00</td><td>1:09:27</td><td>2:30:00</td><td>2:18:53</td></tr>
+    <tr><th scope="row">2:00</th><td>15:00</td><td>13:53</td><td>30:00</td><td>27:47</td><td>38:00</td><td>35:11</td><td>1:16:00</td><td>1:10:22</td><td>1:40:00</td><td>1:32:36</td><td>3:20:00</td><td>3:05:11</td></tr>
+    <tr><th scope="row">2:30</th><td>18:45</td><td>17:22</td><td>37:30</td><td>34:43</td><td>47:30</td><td>43:59</td><td>1:35:00</td><td>1:27:58</td><td>2:05:00</td><td>1:55:44</td><td>4:10:00</td><td>3:51:29</td></tr>
+  </tbody>
+</table>
+
 <h2 id="pool-vs-ow">Why open water pace is slower than pool pace</h2>
-<p>Most swimmers are 5 to 15% slower in open water than in the pool at the same effort. The reasons stack up:</p>
+<p>Most swimmers are 5 to 15% slower in open water than in the pool at the same effort. Published estimates agree: swimpacecalculator.net uses +8%, dincalculator.com uses +7% in calm water and +12% in rough water, and thestandardengine.com puts it at 5–15 seconds per 100 m — a 1:45 pool pace is roughly 1:52 to 2:00. The reasons stack up:</p>
 <ul class="plain">
-  <li><strong>Sighting.</strong> Lifting your head to look ahead breaks your body position and costs speed on every sight. Sight every 6 to 8 strokes, not every 2.</li>
+  <li><strong>Sighting.</strong> Lifting your head breaks your body position and costs speed on every sight. Sight every 6 to 10 strokes, not every 2.</li>
   <li><strong>No walls.</strong> Every pool turn hands you free speed from the push-off. Open water has none.</li>
   <li><strong>Swimming off-line.</strong> A wavy course adds real distance. Over 1.9 km, swimming 5% off-line adds about 100 metres.</li>
   <li><strong>Conditions.</strong> Chop, wind, currents and cold water all cost time, and they change from hour to hour.</li>
-  <li><strong>Drafting and wetsuits give some back.</strong> A wetsuit is worth roughly 5 to 10 seconds per 100, and drafting on someone's feet saves effort at the same speed.</li>
+  <li><strong>Drafting and wetsuits give some back.</strong> A wetsuit is worth 5 to 10 seconds per 100, and drafting saves 10–30% of the energy at the same speed (azpps.com) — about 3 to 7 seconds per 100 m (trisplitcalc.com coaching estimates).</li>
 </ul>
+<p>If your only number is a pool pace, work it out on the <a href="/swim-pace-calculator">swim pace calculator</a> first, then add the gap above.</p>
+
+<h2 id="wetsuit">How much faster is a wetsuit?</h2>
+<p>A wetsuit is faster two ways: buoyancy flattens your body line, and neoprene cuts drag. Gay et al. (2022) measured full-body wetsuits adding 3.2–12.9% velocity; the table turns that range into seconds per 100 m — derived figures, not measurements from this site. At 1:30 to 2:15 the middle of the range is 7 to 10 seconds per 100 m — the usual "5 to 10 seconds".</p>
+<table>
+  <caption>Seconds saved per 100 m (Gay et al., 2022); +8% is the chart assumption.</caption>
+  <thead><tr><th>Pace / 100 m</th><th>At +3.2% velocity</th><th>At +8% velocity</th><th>At +12.9% velocity</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1:30</th><td>2.8 s</td><td>6.7 s</td><td>10.3 s</td></tr>
+    <tr><th scope="row">2:00</th><td>3.7 s</td><td>8.9 s</td><td>13.7 s</td></tr>
+    <tr><th scope="row">2:30</th><td>4.7 s</td><td>11.1 s</td><td>17.1 s</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sighting">Sighting and drafting</h2>
+<p>Every 6 to 10 strokes is the consensus across kiefer.com, sonicendurance.com and triathlete.com. Sight more often in chop, in a crowd or at a turn buoy. Lift just your eyes, breathe to the side in the same breath, and get your head down again.</p>
+<table>
+  <caption>Per 100 m (trisplitcalc.com coaching estimates).</caption>
+  <thead><tr><th>Adjustment</th><th>Who it applies to</th><th>Per 100 m</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Sighting</th><td>Experienced sighters</td><td>+4 s</td></tr>
+    <tr><th scope="row">Sighting</th><td>Intermediate swimmers</td><td>+8 s</td></tr>
+    <tr><th scope="row">Sighting</th><td>New to open water</td><td>+15 s</td></tr>
+    <tr><th scope="row">Drafting</th><td>In another swimmer's slipstream</td><td>−3 to −7 s</td></tr>
+  </tbody>
+</table>
+<p>The swimmer ahead pulls water with them: swimming on their feet saves 10–30% of the energy at the same speed (azpps.com). Sit on the feet of a swimmer going your pace and let them navigate.</p>
 
 <h2 id="measure">How to measure an open water swim</h2>
 <p>A GPS watch is the usual tool: it records the distance you actually swam, including the wobbles. That matters, because the pace the calculator gives you is only as good as the distance you enter. If your watch says 2.1 km for a course marked 1.9 km, you swam 2.1 km — use the watch number.</p>
 <p>Without a watch, use a known course: a measured lake loop, a marked swim course, or a beach with distance markers. Do not guess the distance — a 10% error in distance is a 10% error in pace.</p>
+
+<p>GPS watches read long in water: the watch dips under with every stroke and loses signal. thestandardengine.com puts the usual gap at 3–8% over the straight-line distance. Races credit the straight-line tangent between buoys, the accepted convention (openwaterswimming.com), not the line you swam.</p>
+<p>Without a watch, measure with what does not move: swim buoy to buoy and count the lengths, or line up two fixed landmarks. A buoy drifts; a landmark does not.</p>
+
+<h2 id="cut-offs">Swim cut-offs: the slowest pace that still makes it</h2>
+<p>Triathlon cut-offs: 1:10:00 for 1.9 km, 2:20:00 for 3.8 km. Both give the same slowest safe pace: 4,200 ÷ 19 = 221.1 seconds, or 3:41.1 per 100 m — and 8,400 ÷ 38 = 221.1.</p>
+<p>So 3:41 per 100 m makes either cut-off — aim for 3:30 or better.</p>
+
+<h2 id="cold-water">Cold water: the 15 °C line</h2>
+<p>Below 15 °C the RNLI treats the water as cold enough to need a wetsuit and acclimatisation. Cold tightens muscles and shortens your stroke. Races set their own wetsuit bands — compulsory in cold water, banned in warm — so check the race guide.</p>
+
+<h2 id="stroke-rate">Stroke rate by pace</h2>
+<p>Stroke-rate brackets from thestandardengine.com:</p>
+<table>
+  <caption>Anchor points from thestandardengine.com; in-between bands are not published.</caption>
+  <thead><tr><th>Pace / 100 m</th><th>Typical stroke rate</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Faster than 1:18</th><td>~75 spm</td></tr>
+    <tr><th scope="row">1:36–2:00</th><td>~60 spm</td></tr>
+    <tr><th scope="row">Slower than 2:30</th><td>~48 spm</td></tr>
+  </tbody>
+</table>
 
 <h2 id="pacing">Pacing a long open water swim</h2>
 <p>Start controlled. The first 200 metres of an open water race are the fastest and the messiest; the swimmers who win long swims are the ones still holding pace in the last quarter. Pick a pace you can hold for the whole distance, sight little and often, and draft whenever you can.</p>
@@ -254,19 +332,21 @@ figcaption{font-size:.83rem;color:#6b7c8d;margin-top:.5rem}
 <h2 id="faq">Frequently asked questions</h2>
 <div class="faq">
   <details open><summary><h3 id="q-slower">Why is my open water pace slower than my pool pace?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>Sighting, waves, swimming off-line and no walls all cost time — usually 5 to 15% at the same effort. A 1:45 pool pace is often a 1:52 to 2:00 open water pace. Compare open water with open water, not with the pool.</p></details>
+  <p>Sighting, waves, swimming off-line and no walls all cost time. The usual gap is 5–15 seconds per 100 m (thestandardengine.com), or about 7–12% (dincalculator.com) — a 1:45 pool pace is often a 1:52 to 2:00 open water pace.</p></details>
   <details><summary><h3 id="q-measure">How do I measure distance in open water?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>With a GPS watch, which records the distance you actually swam, wobbles included. Without one, use a measured course — a lake loop, a marked race course, or beach distance markers. Never guess the distance; a 10% error in distance is a 10% error in pace.</p></details>
+  <p>With a GPS watch, which records the distance you actually swam, wobbles included. Your watch usually reads 3–8% longer than the official course distance (thestandardengine.com) — races credit the straight-line tangent between buoys (openwaterswimming.com), not the line you swam. Without a watch, use a measured course.</p></details>
   <details><summary><h3 id="q-m-or-yd">Should I use pace per 100 m or per 100 yd?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
   <p>Use per 100 m for open water — races are measured in metres almost everywhere, including all triathlon swims. Per 100 yards is only useful if you train in a yards pool and want to compare. The calculator shows both.</p></details>
   <details><summary><h3 id="q-wetsuit">How much faster is a wetsuit in open water?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>Roughly 5 to 10 seconds per 100 metres for most age-groupers, from the extra buoyancy and the smoother body line. Weaker swimmers gain more. It does not fix poor sighting or a wavy line.</p></details>
+  <p>Published research (Gay et al., 2022) puts full-body wetsuits at 3.2–12.9% faster in velocity — about 3 to 17 seconds per 100 m, or roughly 5 to 10 seconds for most age-groupers. Weaker swimmers gain more. It does not fix poor sighting or a wavy line.</p></details>
   <details><summary><h3 id="q-sight">How often should I sight?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>Every 6 to 8 strokes in calm water, more often in chop or in a crowd. Lift just your eyes, breathe to the side in the same breath, and get your head down again. Sighting every 2 strokes costs a lot of speed.</p></details>
+  <p>Every 6 to 10 strokes — the consensus across kiefer.com, sonicendurance.com and triathlete.com. More often in chop or in a crowd. Lift just your eyes, breathe to the side in the same breath, and get your head down again. Inexperienced sighters lose around 15 seconds per 100 m (trisplitcalc.com coaching estimate).</p></details>
   <details><summary><h3 id="q-cold">Does cold water slow you down?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>Yes. Cold water tightens muscles, shortens your stroke and raises your heart rate, and it can cut a swim short. A wetsuit helps, but acclimatisation — regular cold swims before the event — helps more.</p></details>
+  <p>Yes. Cold water tightens muscles, shortens your stroke and raises your heart rate. Below 15 °C the RNLI treats the water as cold enough to need a wetsuit and proper acclimatisation. A wetsuit helps, but acclimatisation — regular cold swims before the event — helps more.</p></details>
   <details><summary><h3 id="q-draft">Does drafting work in open water?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-  <p>Yes, and it is the easiest free speed available. Swimming on someone's feet saves roughly 10 to 20 percent of the effort at the same speed. It is legal in triathlon and in most open water races.</p></details>
+  <p>Yes — the easiest free speed available. Swimming on someone's feet saves 10–30% of the energy at the same speed (azpps.com), about 3 to 7 seconds per 100 m (trisplitcalc.com coaching estimates). It is legal in triathlon and in most open water races.</p></details>
+  <details><summary><h3 id="q-cutoff">What is the slowest pace that makes the Ironman swim cut-off?</h3><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="#6b7c8d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <p>3:41 per 100 m. The 1.9 km (70.3) cut-off is 1:10:00 and the 3.8 km (Ironman) cut-off is 2:20:00, and both work out to the same pace: 4,200 ÷ 19 = 221 seconds per 100 m. Aim for 3:30 or better to leave a margin.</p></details>
 </div>
 
 <div class="related"><p class="rh">More tools</p><ul>
@@ -447,7 +527,7 @@ sync();
      "name": "Why is my open water pace slower than my pool pace?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sighting, waves, swimming off-line and no walls all cost time — usually 5 to 15% at the same effort. A 1:45 pool pace is often a 1:52 to 2:00 open water pace. Compare open water with open water, not with the pool."
+      "text": "Sighting, waves, swimming off-line and no walls all cost time. The usual gap is 5–15 seconds per 100 m (thestandardengine.com), or about 7–12% (dincalculator.com) — a 1:45 pool pace is often a 1:52 to 2:00 open water pace."
      }
     },
     {
@@ -455,7 +535,7 @@ sync();
      "name": "How do I measure distance in open water?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "With a GPS watch, which records the distance you actually swam, wobbles included. Without one, use a measured course — a lake loop, a marked race course, or beach distance markers. Never guess the distance; a 10% error in distance is a 10% error in pace."
+      "text": "With a GPS watch, which records the distance you actually swam, wobbles included. Your watch usually reads 3–8% longer than the official course distance (thestandardengine.com) — races credit the straight-line tangent between buoys (openwaterswimming.com), not the line you swam. Without a watch, use a measured course."
      }
     },
     {
@@ -471,7 +551,7 @@ sync();
      "name": "How much faster is a wetsuit in open water?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Roughly 5 to 10 seconds per 100 metres for most age-groupers, from the extra buoyancy and the smoother body line. Weaker swimmers gain more. It does not fix poor sighting or a wavy line."
+      "text": "Published research (Gay et al., 2022) puts full-body wetsuits at 3.2–12.9% faster in velocity — about 3 to 17 seconds per 100 m, or roughly 5 to 10 seconds for most age-groupers. Weaker swimmers gain more. It does not fix poor sighting or a wavy line."
      }
     },
     {
@@ -479,7 +559,7 @@ sync();
      "name": "How often should I sight?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Every 6 to 8 strokes in calm water, more often in chop or in a crowd. Lift just your eyes, breathe to the side in the same breath, and get your head down again. Sighting every 2 strokes costs a lot of speed."
+      "text": "Every 6 to 10 strokes — the consensus across kiefer.com, sonicendurance.com and triathlete.com. More often in chop or in a crowd. Lift just your eyes, breathe to the side in the same breath, and get your head down again. Inexperienced sighters lose around 15 seconds per 100 m (trisplitcalc.com coaching estimate)."
      }
     },
     {
@@ -487,7 +567,7 @@ sync();
      "name": "Does cold water slow you down?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Cold water tightens muscles, shortens your stroke and raises your heart rate, and it can cut a swim short. A wetsuit helps, but acclimatisation — regular cold swims before the event — helps more."
+      "text": "Yes. Cold water tightens muscles, shortens your stroke and raises your heart rate. Below 15 °C the RNLI treats the water as cold enough to need a wetsuit and proper acclimatisation. A wetsuit helps, but acclimatisation — regular cold swims before the event — helps more."
      }
     },
     {
@@ -495,7 +575,15 @@ sync();
      "name": "Does drafting work in open water?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, and it is the easiest free speed available. Swimming on someone's feet saves roughly 10 to 20 percent of the effort at the same speed. It is legal in triathlon and in most open water races."
+      "text": "Yes — the easiest free speed available. Swimming on someone's feet saves 10–30% of the energy at the same speed (azpps.com), about 3 to 7 seconds per 100 m (trisplitcalc.com coaching estimates). It is legal in triathlon and in most open water races."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the slowest pace that makes the Ironman swim cut-off?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "3:41 per 100 m. The 1.9 km (70.3) cut-off is 1:10:00 and the 3.8 km (Ironman) cut-off is 2:20:00, and both work out to the same pace: 4,200 ÷ 19 = 221 seconds per 100 m. Aim for 3:30 or better to leave a margin."
      }
     }
    ]
