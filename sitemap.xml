@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://timeswimconvertor.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://timeswimconvertor.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://timeswimconvertor.com/"/>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -81,7 +81,7 @@
   <url><loc>https://timeswimconvertor.com/long-course-short-course-converter</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/swolf-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/critical-swim-speed-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://timeswimconvertor.com/swimming-calorie-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://timeswimconvertor.com/swimming-calorie-calculator</loc><xhtml:link rel="alternate" hreflang="en" href="https://timeswimconvertor.com/swimming-calorie-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://timeswimconvertor.com/it/calcolatore-calorie-bruciate-nuoto"/><xhtml:link rel="alternate" hreflang="x-default" href="https://timeswimconvertor.com/swimming-calorie-calculator"/><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/triathlon-swim-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/open-water-swim-pace-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/how-to-swim-faster-freestyle</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
@@ -91,6 +91,7 @@
   <url><loc>https://timeswimconvertor.com/swimming-for-weight-loss</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/es/calculadora-ritmo-natacion</loc><xhtml:link rel="alternate" hreflang="en" href="https://timeswimconvertor.com/swim-pace-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://timeswimconvertor.com/es/calculadora-ritmo-natacion"/><xhtml:link rel="alternate" hreflang="x-default" href="https://timeswimconvertor.com/swim-pace-calculator"/><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/es/calculadora-puntos-fina</loc><xhtml:link rel="alternate" hreflang="en" href="https://timeswimconvertor.com/fina-points-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://timeswimconvertor.com/es/calculadora-puntos-fina"/><xhtml:link rel="alternate" hreflang="x-default" href="https://timeswimconvertor.com/fina-points-calculator"/><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://timeswimconvertor.com/it/calcolatore-calorie-bruciate-nuoto</loc><xhtml:link rel="alternate" hreflang="en" href="https://timeswimconvertor.com/swimming-calorie-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://timeswimconvertor.com/it/calcolatore-calorie-bruciate-nuoto"/><xhtml:link rel="alternate" hreflang="x-default" href="https://timeswimconvertor.com/swimming-calorie-calculator"/><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://timeswimconvertor.com/about</loc><lastmod>2026-11-29</lastmod><priority>0.3</priority></url>
   <url><loc>https://timeswimconvertor.com/privacy</loc><lastmod>2026-11-26</lastmod><priority>0.3</priority></url>
   <url><loc>https://timeswimconvertor.com/contact</loc><lastmod>2026-11-26</lastmod><priority>0.3</priority></url>
