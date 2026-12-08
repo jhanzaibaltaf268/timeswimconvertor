@@ -11,3 +11,4 @@ User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://timeswimconvertor.com/sitemap.xml
+Sitemap: https://timeswimconvertor.com/news-sitemap.xml

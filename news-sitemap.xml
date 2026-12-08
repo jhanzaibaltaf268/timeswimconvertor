@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://timeswimconvertor.com/swimming-news</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://timeswimconvertor.com/swimming-news/beijing-2026-short-course-worlds-recap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TimeSwimConvertor</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Beijing 2026: 32 World Records Fall as USA Tops the Table</news:title>
+    </news:news>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://timeswimconvertor.com/swimming-news/beijing-2026-world-records</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TimeSwimConvertor</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Douglass, Marchand and Coetze: Beijing's Record Breakers</news:title>
+    </news:news>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://timeswimconvertor.com/swimming-news/tatjana-smith-switches-to-netherlands</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TimeSwimConvertor</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Tatjana Smith Switches to the Netherlands for LA 2028</news:title>
+    </news:news>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://timeswimconvertor.com/swimming-news/swimmers-of-the-year-2026-mcevoy-douglass</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TimeSwimConvertor</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>McEvoy and Douglass Named Swimmers of the Year 2026</news:title>
+    </news:news>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+</urlset>
